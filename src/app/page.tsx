@@ -7,9 +7,12 @@ import { useUsername } from "@/hooks/use-username";
 import { Suspense } from "react";
 
 const Page = ()=> {
-    <Suspense>
+  return(
+<Suspense>
       <Lobby/>
     </Suspense>
+  )
+    
 }
 export default Page
 
