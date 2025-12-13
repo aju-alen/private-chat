@@ -23,6 +23,8 @@ export default Page
 
   const searchParams = useSearchParams()
   const wasDestroyed = searchParams.get("destroyed") === "true"
+  console.log({"This is the env url":process.env.BACKEND_URL});
+  
   const error = searchParams.get("error")
 
   const { mutate: createRoom } = useMutation({
